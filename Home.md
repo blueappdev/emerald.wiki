@@ -1,2 +1,2 @@
-Welcome to the emerald wiki!
-x
+Welcome to my wiki!
+[My SSH setup](SSH-setup)
